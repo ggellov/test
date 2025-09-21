@@ -1,0 +1,12 @@
+.bold{
+    font-weight: bold;
+}
+.cur{
+    font-style: italic;
+}
+.color{
+    color: rgb(124, 62, 1)
+}
+.bg{
+    background: rgb(223, 171, 112) url("../img/shiba-inu-dog-taking-walk_974629-59222.jpg"); background-repeat: no-repeat; background-position: 50ex 20ex;
+}
